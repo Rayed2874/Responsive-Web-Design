@@ -1,0 +1,34 @@
+input[type="checkbox"]{
+  appearance:none;
+  border:5px solid black;
+}
+input[type="checkbox"]:checked::after{
+  content:"✓";
+}
+input[type="checkbox"]:checked{
+  background-color:#aabbff;
+  border:2px solid crimson;
+
+}
+h1{
+  text-align:center;
+}
+.feature-card-container{
+  margin:0 auto;
+  text-align :center;
+  padding:8px;
+  width:100%;
+  min-width:300px;
+  display:flex;
+}
+.feature-card{
+  margin:20px;
+  padding:10px;
+  border:1px solid black;
+  border-radius:5px;
+}
+.feature-card:hover{
+  border:3px solid gold;
+  border-radius:5px;
+  box-shadow:5px 5px 5px 5px gold;
+}

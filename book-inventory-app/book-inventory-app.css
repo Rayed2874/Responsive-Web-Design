@@ -1,0 +1,112 @@
+* {
+    font-family: Arial;
+}
+
+table {
+    width: 800px;
+    height: 400px;
+}
+
+th {
+    font-size: 1.3em;
+    padding: 10px;
+    background-image: linear-gradient(lightblue 15%, rgb(181, 181, 249));
+}
+
+.read {
+    background-image: linear-gradient(lightgreen 15%, rgb(78, 255, 78));
+}
+
+.to-read {
+    background-image: linear-gradient(lightyellow 15%, yellow);
+}
+
+.in-progress {
+    background-image: linear-gradient(pink 15%, rgb(255, 92, 92));
+}
+
+tr[class="to-read"] {
+    background-image: linear-gradient(yellow 15%, orange);
+}
+
+tr[class="to-read"] span[class="status"] {
+    background-image: linear-gradient(yellow 15%, orange);
+    border: 2px solid orange;
+    border-radius: 5px;
+    display: inline;
+    padding: 5px 20px;
+}
+
+tr[class="read"] {
+    background-image: linear-gradient(lightgreen 15%, rgb(78, 249, 78));
+}
+
+tr[class="read"] span[class="status"] {
+    display: inline;
+    background-image: linear-gradient(lightgreen 15%, rgb(78, 249, 78));
+    border: 2px solid green;
+    border-radius: 15px;
+    padding: 5px 20px;
+}
+
+tr[class="in-progress"] {
+    background-image: linear-gradient(rgb(249, 130, 154) 15%, rgb(242, 135, 135));
+}
+
+tr[class="in-progress"] span[class="status"] {
+    display: inline;
+    background-image: linear-gradient(rgb(247, 95, 125) 15%, rgb(244, 195, 195));
+    border: 2px solid red;
+    border-radius: 5px;
+    padding: 5px 20px;
+}
+
+span[class="status"],
+span[class^="rate"] {
+    height: 20px;
+    width: 20px;
+    padding: 2px;
+}
+
+td {
+    width: 200px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+span {
+    display: inline-block;
+}
+
+span[class^="rate"] {
+    width: auto;
+    height: auto;
+    white-space: nowrap;
+}
+
+
+span[class^="rate"]>span {
+    display: inline-block;
+    border: 2px solid black;
+    border-radius: 100%;
+    margin: 2px;
+    height: 40px;
+    width: 40px;
+    background-color: white;
+}
+
+
+span[class~="one"]>span:first-of-type {
+    background-image: linear-gradient(orange 50%, red);
+}
+
+
+span[class~="two"]>span:nth-child(-n + 2) {
+    background-image: linear-gradient(orange 50%, red);
+}
+
+
+span[class~="three"] span {
+    background-image: linear-gradient(orange 50%, red);
+}

@@ -1,0 +1,65 @@
+.pricing-container {
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid black
+}
+
+.pricing-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 0 0 200px;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+    background: rgb(247, 247, 247);
+    font-family: sans-serif;
+}
+
+.basic-plan {
+    order: 0;
+}
+
+.pro-plan {
+    order: 1;
+    flex-grow: 2;
+    max-width: 200px;
+}
+
+.premium-plan {
+    order: 2;
+}
+
+.tick::before {
+    content: "✓ ";
+    color: lightgreen;
+}
+
+.cross::before {
+    content: "✗ ";
+    color: red;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.price {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0;
+
+}
+
+p {
+    margin-top: 0;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}

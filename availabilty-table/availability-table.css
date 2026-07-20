@@ -1,0 +1,79 @@
+:root {
+  --color0: #daffda;
+  --color1: #96ff96;
+  --color2: #6fff6f;
+  --color3: #41ff41;
+  --color4: #56ff56;
+  --color5: #00ff00;
+  --solid-border: 1px solid black;
+  --dashed-border: 1px dashed black;
+}
+
+.available-0 {
+  background-color: var(--color0);
+}
+
+.available-1 {
+  background-color: var(--color1);
+}
+
+.available-2 {
+  background-color: var(--color2);
+}
+
+.available-3 {
+  background-color: var(--color3);
+}
+
+.available-4 {
+  background-color: var(--color4);
+}
+
+.available-5 {
+  background-color: var(--color5);
+}
+
+td {
+  width: 20%;
+}
+
+.sharp td {
+  border-bottom: var(--solid-border);
+}
+
+.half td {
+  border-bottom: var(--dashed-border);
+}
+
+/* #legend-gradient{
+ background-image:linear-gradient(var(--color1) 20%,var(--color2) 40%,var(--color3) 60%,var(--color4) 80%,var(--color5) 100%);
+} */
+
+#legend {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: fit-content;
+
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+}
+
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#legend-gradient {
+  background-image: linear-gradient(
+    to right,
+    var(--color0) 0% 17%,
+    var(--color1) 17% 33%,
+    var(--color2) 33% 50%,
+    var(--color3) 50% 67%,
+    var(--color4) 67% 83%,
+    var(--color5) 83% 100%
+  );
+}

@@ -1,0 +1,60 @@
+#image {
+    max-width: 100%;
+    height: auto;
+}
+
+img {
+    margin: auto;
+    display: block;
+}
+
+#tribute-info {
+    font-style: italic;
+}
+
+#right-align {
+    text-align: right;
+}
+
+#title {
+    text-align: center;
+}
+
+.line {
+    text-align: center;
+}
+
+#img-div {
+    margin-top:10px;
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+body {
+    background-color: rgb(209, 208, 208);
+    font-family: arial;
+}
+
+h3 {
+    text-align: center;
+}
+
+ul>li {
+    padding-bottom: 10px;
+    line-height: 1.5em;
+}
+
+#tribute-info {
+    max-width: 350px;
+    text-align: center;
+    margin: 10px auto;
+}
+
+#tribute-link {
+    color: rgb(3, 72, 209);
+}
+ul{
+    margin:10px 50px;
+}
