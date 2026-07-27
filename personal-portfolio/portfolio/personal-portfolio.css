@@ -13,7 +13,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
-
+    
 }
 
 #welcome-section p {
@@ -84,7 +84,6 @@ main {
     width: 100%;
     max-width: 1280px;
     margin: 0 auto;
-    margin-bottom: 6rem;
 }
 
 img {
@@ -99,5 +98,85 @@ img {
 
 a {
     text-decoration: none;
+
+}
+
+h2{
+    text-align:center;
+    margin-bottom:10vh;
+    font-size:3rem;
+    color:rgb(224, 224, 224);
+}
+
+.heading{
+    width:100%;
+    padding-top:2vh;
+    padding-bottom:2vh;
+    text-align: center;
+    color:rgb(224,224,224);
+    background-color: #45567d;
+    font-size:1.2rem;
+}
+
+.code{
+    color: #45567d;
+    transition: 0.3s;
+}
+
+.project-tile:hover .code{
+    color:#ff7f50;
+}
+
+#contact-me-section{
+    background-color: #303841;
+    height:15vh;
+    width:100%;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 1.5rem;
+    
+}
+#profile-link{
+    color:#F0F0F0;
+    
+}
+@media screen and (max-width:440px){
+    .project-grid{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #welcome-section {
+        height:auto;
+        min-height:100vh
+    }
+    h1,h2,h3,h4,p{
+        font-size: initial;
+    }
+    #welcome-section *:hover{
+        transform:none;
+    }
+
+    h1{
+        font-size: 2rem;
+    }
+    h2{
+        font-size:1.5rem;
+    }
+    p{
+        font-size:0.75rem;
+        width:90%;
+    }
+    #contact-me-section{
+        height:auto;
+        font-size: initial;
+        flex-direction: column;
+        justify-content: center;
+    }
+    #contact-me-section a {
+        margin:5px;
+    }
 
 }
